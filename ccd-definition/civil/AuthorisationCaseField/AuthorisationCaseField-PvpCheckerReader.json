@@ -1,0 +1,146 @@
+[
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "SearchCriteria",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "caseFlags",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant1",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant2",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant1LitigationFriend",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant2LitigationFriend",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1LitigationFriend",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2LitigationFriend",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "genericLitigationFriend",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicantWitnesses",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicantExperts",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1Witnesses",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1Experts",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2Witnesses",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2Experts",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "R"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant1OrgIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant2OrgIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1OrgIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2OrgIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "applicant1LRIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent1LRIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "CaseFieldID": "respondent2LRIndividuals",
+    "UserRole": "pvp-checker-profile",
+    "CRUD": "CR"
+  }
+]

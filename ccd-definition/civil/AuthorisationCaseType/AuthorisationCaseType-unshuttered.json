@@ -46,5 +46,12 @@
       "citizen-profile"
     ],
     "CRUD": "CRU"
+  },
+  {
+    "CaseTypeID": "CIVIL",
+    "UserRoles": [
+      "pvp-checker-profile"
+    ],
+    "CRUD": "R"
   }
 ]
